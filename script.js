@@ -15,7 +15,7 @@ const themes = {
             "je2.jpg",
             "je3.jpg"
         ],
-        background: "jeback.png"
+        background: "jeback.jpg"
     },
 
     summer: {
