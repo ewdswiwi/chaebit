@@ -1,1 +1,91 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chaebit ♡</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a class="logo" href="#">chaebit <span>♡</span></a>
+
+        <button class="theme-button" id="themeButton" aria-label="Change theme">
+            <span>🎨</span> Themes
+        </button>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <p class="eyebrow">YOUR LITTLE SELF-CARE SPACE</p>
+            <h1>Make time for <span>yourself.</span></h1>
+            <p class="subtitle">A little care, a little love, every day.</p>
+        </section>
+
+        <section class="hero">
+            <div class="hero-image">
+                <div class="image-placeholder">♡</div>
+            </div>
+            <div class="hero-text">
+                <p class="eyebrow">A NOTE TO YOU</p>
+                <h2>You deserve a moment of peace.</h2>
+                <p>Slow down, breathe, and enjoy the little things.</p>
+            </div>
+        </section>
+
+        <section class="dashboard">
+
+            <article class="card habits">
+                <p class="eyebrow">DAILY ROUTINE</p>
+                <h2>Today's rituals ♡</h2>
+                <div id="habitList">
+                    <label><input type="checkbox"> Morning skincare</label>
+                    <label><input type="checkbox"> Drink some water</label>
+                    <label><input type="checkbox"> Take a little break</label>
+                    <label><input type="checkbox"> Evening skincare</label>
+                </div>
+                <p class="progress-text" id="progressText">0 of 4 completed</p>
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </article>
+
+            <article class="card mood">
+                <p class="eyebrow">MOOD CHECK</p>
+                <h2>How are you feeling?</h2>
+                <div class="moods">
+                    <button class="mood-option">☀️</button>
+                    <button class="mood-option">🌷</button>
+                    <button class="mood-option">☁️</button>
+                    <button class="mood-option">🌙</button>
+                </div>
+                <p id="moodText">Choose your mood today.</p>
+            </article>
+
+            <article class="card notes">
+                <p class="eyebrow">LITTLE THOUGHTS</p>
+                <h2>Dear diary...</h2>
+                <textarea id="diaryNote" placeholder="Write something..."></textarea>
+                <p class="save-status" id="saveStatus"></p>
+            </article>
+
+        </section>
+
+        <footer>made with love ♡ chaebit</footer>
+
+    </main>
+
+    <div class="theme-menu" id="themeMenu">
+        <button data-theme="christmas">🎄 Christmas</button>
+        <button data-theme="jewelry">💎 Jewelry</button>
+        <button data-theme="summer">☀️ Summer</button>
+        <button data-theme="london">🎡 London</button>
+    </div>
+
+</body>
+</html>
+
